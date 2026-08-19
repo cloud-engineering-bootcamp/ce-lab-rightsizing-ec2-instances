@@ -1,0 +1,4 @@
+InstanceId,Name,Type,vCPUs,AvgCPU%,Status
+i-0d3d427675589e1e4,rightsizing-web-server,t3.small,2,N/A,NO_DATA
+i-025b88dcf912aa70a,rightsizing-api-server,t3.micro,2,N/A,NO_DATA
+i-07c290b1f1e1a2186,rightsizing-data-processor,t3.small,2,N/A,NO_DATA
