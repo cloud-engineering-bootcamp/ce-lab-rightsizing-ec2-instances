@@ -1,57 +1,22 @@
+
 # Lab M7.03 - Rightsizing EC2 Instances
 
-**Repository:** [https://github.com/cloud-engineering-bootcamp/ce-lab-rightsizing-ec2-instances](https://github.com/cloud-engineering-bootcamp/ce-lab-rightsizing-ec2-instances)
+## What I Did
 
-**Activity Type:** Individual  
-**Estimated Time:** 45-60 minutes
+- Launched 3 EC2 instances of different sizes (t3.small, c7i-flex.large, m7i-flex.large)
+- Installed CloudWatch agent and collected CPU + memory metrics
+- Ran stress tests to simulate varied workloads
+- Analyzed utilization and created a rightsizing report
+- Resized over-provisioned instances and verified operation
 
-## Learning Objectives
+## Key Findings
 
-Based on Module 7 Day 2 lessons
+- api-server (c7i-flex.large) averaged 2% CPU — downsized to t3.micro
+- data-processor (m7i-flex.large) averaged 2% CPU — downsized to t3.small
+- Projected monthly savings: $109.37 at standard on-demand rates ($0 actual cost — all types used are Free Tier eligible in this account)
 
-## Prerequisites
+## Screenshots
 
-- [ ] AWS account with appropriate permissions
-- [ ] Completed Module 7 lessons through Day 2
-
-## Introduction
-
-This lab applies concepts from the lessons to real AWS resources.
-
-## Your Task
-
-Complete hands-on exercises following lab instructions.
-
-**Time limit:** 45-60 minutes
-
-## Step-by-Step Instructions
-
-### Core Steps
-
-Follow detailed instructions in the lab guide (to be provided by instructor).
-
-Key activities include:
-- Analyzing current state
-- Implementing optimizations
-- Measuring results
-- Documenting findings
-
-## Submission
-
-Submit GitHub repository with:
-1. Lab report documenting your work
-2. Screenshots of results
-3. README with summary
-
-## Verification Checklist
-
-- [ ] Completed all required steps
-- [ ] Documented findings
-- [ ] Captured screenshots
-- [ ] Submitted to GitHub
-
-## Additional Resources
-
-Refer to Module 7 Day 2 lessons and AWS documentation.
-
-**Good luck! 🚀**
+- cloudwatch-metrics.png
+- rightsizing-report-table.png
+- post-resize-verification.png
